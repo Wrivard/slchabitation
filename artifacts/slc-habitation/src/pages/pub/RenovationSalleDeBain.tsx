@@ -1,4 +1,5 @@
 import { PubLayout } from '@/components/pub/PubLayout';
+import { newBathroomPhotos } from '@/lib/project-photos';
 import { PubCTA } from '@/components/pub/PubCTA';
 import {
   PubActionBar,
@@ -135,6 +136,7 @@ const serviceCities = [
 ];
 
 const bathroomGallery = [
+  ...newBathroomPhotos,
   {
     ...bathPhotos.dark,
     sizes: '(min-width: 768px) 55vw, 100vw',

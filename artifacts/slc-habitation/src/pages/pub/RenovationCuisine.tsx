@@ -1,4 +1,5 @@
 import { PubLayout } from '@/components/pub/PubLayout';
+import { newKitchenPhotos } from '@/lib/project-photos';
 import { PubCTA } from '@/components/pub/PubCTA';
 import {
   PubSectionHeader,
@@ -131,6 +132,7 @@ const serviceCities = [
 ];
 
 const kitchenGallery = [
+  ...newKitchenPhotos,
   {
     ...kitchenPhotos.white,
     sizes: '(min-width: 768px) 55vw, 100vw',

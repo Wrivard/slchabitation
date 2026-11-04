@@ -4,6 +4,8 @@ import { useSitePageBehaviors } from '@/lib/behaviors/site-page';
 import { enableFaqAccessibility } from '@/lib/behaviors/faq-disclosure';
 import { setupCategoryFilter } from '@/lib/categoryFilter';
 import { applyGalleryImageFit } from '@/lib/behaviors/gallery-image-fit';
+import { newProjectPhotos } from '@/lib/project-photos';
+import { ProjectPhotoLink } from '@/components/site/ProjectPhotoLink';
 
 /**
  * Page « /realisations ».
@@ -549,6 +551,17 @@ margin: 0rem !important;
                       <div className="blog22_list-wrapper">
                         {' '}
                         <div className="w-layout-grid blog22_list realisations-gallery__grid">
+                          {newProjectPhotos.map((photo) => (
+                            <div key={photo.id} className="blog22_item" data-category="interieur">
+                              <ProjectPhotoLink
+                                photo={photo}
+                                className="blog22_item-link w-lightbox w-inline-block"
+                                wrapperClassName="blog22_image-wrapper"
+                                imageClassName="blog22_image"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 50vw"
+                              />
+                            </div>
+                          ))}
                           {' '}
                           {' '}
                           <div className="blog22_item" data-category="interieur">

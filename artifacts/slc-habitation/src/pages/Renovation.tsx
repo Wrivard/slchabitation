@@ -2,6 +2,8 @@ import { useEffect, useRef } from 'react';
 
 import { useSitePageBehaviors } from '@/lib/behaviors/site-page';
 import { enableFaqAccessibility } from '@/lib/behaviors/faq-disclosure';
+import { livingRoomPhoto } from '@/lib/project-photos';
+import { ProjectPhotoLink } from '@/components/site/ProjectPhotoLink';
 
 /**
  * Page « /renovation ».
@@ -1431,6 +1433,13 @@ margin: 0rem !important;
                     </div>
                     {' '}
                     <div data-reveal-group-nested="" className="gallery8_list">
+                      <ProjectPhotoLink
+                        photo={livingRoomPhoto}
+                        className="gallery8_lightbox-link w-inline-block w-lightbox"
+                        wrapperClassName="gallery8_image-wrapper-large"
+                        imageClassName="gallery8_image1"
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                      />
                       {' '}
                       <a href="/images/relume-655453.jpeg" className="gallery8_lightbox-link w-inline-block w-lightbox">
                         {' '}
