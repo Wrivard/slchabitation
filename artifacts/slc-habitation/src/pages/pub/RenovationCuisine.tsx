@@ -265,7 +265,7 @@ export default function RenovationCuisinePub() {
           { icon: ShieldCheck, text: 'Licence RBQ : 8351-9033-59' },
         ]}
         action={<PubCTA service="renovation-cuisine" size="lg" testId="button-hero-cta">Obtenir ma soumission sans frais</PubCTA>}
-        image={kitchenImages.hero}
+        image={{ ...newKitchenPhotos[0], src: newKitchenPhotos[0].fullSrc, sizes: '100vw' }}
         objectPosition="center 30%"
         thumbs={heroThumbs}
         thumbsLabel="Cuisines réalisées"

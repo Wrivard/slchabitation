@@ -226,7 +226,7 @@ function createPrerenderedPage(sourceHtml, route, appScript) {
   const preloadSets = {
     '/services/agrandissement-maison':
       '/images/upscale-house-1-min-1-p-800.webp 800w, /images/upscale-house-1-min-1-p-1080.webp 1080w, /images/upscale-house-1-min-1-p-1600.webp 1600w',
-    '/services/renovation-cuisine': `${D}Cuisine/finitions-cuisine-02-p-500.webp 500w, ${D}Cuisine/finitions-cuisine-02-p-800.webp 800w, ${D}Cuisine/finitions-cuisine-02-p-1600.webp 1600w`,
+    '/services/renovation-cuisine': '/images/projets/cuisine-salle-a-manger-p-500.webp 500w, /images/projets/cuisine-salle-a-manger-p-800.webp 800w, /images/projets/cuisine-salle-a-manger.webp 1600w',
     '/services/renovation-salle-de-bain': `${D}Salle%20de%20Bain/20250920_190401-p-500.webp 500w, ${D}Salle%20de%20Bain/20250920_190401-p-800.webp 800w, ${D}Salle%20de%20Bain/20250920_190401-p-1600.webp 1600w`,
     '/services/renovation-sous-sol': `${D}randoms/IMG_20231107_093929_1787769698943-p-500.webp 500w, ${D}randoms/IMG_20231107_093929_1787769698943-p-800.webp 800w, ${D}randoms/IMG_20231107_093929_1787769698943-p-1600.webp 1600w`,
   };
