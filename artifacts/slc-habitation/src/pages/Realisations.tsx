@@ -5,6 +5,7 @@ import { enableFaqAccessibility } from '@/lib/behaviors/faq-disclosure';
 import { setupCategoryFilter } from '@/lib/categoryFilter';
 import { applyGalleryImageFit } from '@/lib/behaviors/gallery-image-fit';
 import { newProjectPhotos } from '@/lib/project-photos';
+import { additionalProjectPhotos } from '@/lib/additional-project-photos';
 import { ProjectPhotoLink } from '@/components/site/ProjectPhotoLink';
 
 /**
@@ -551,8 +552,8 @@ margin: 0rem !important;
                       <div className="blog22_list-wrapper">
                         {' '}
                         <div className="w-layout-grid blog22_list realisations-gallery__grid">
-                          {newProjectPhotos.map((photo) => (
-                            <div key={photo.id} className="blog22_item" data-category="interieur">
+                          {[...newProjectPhotos, ...additionalProjectPhotos].map((photo) => (
+                            <div key={photo.id} className="blog22_item" data-category={photo.category === 'Rénovation extérieure' ? 'exterieur' : 'interieur'}>
                               <ProjectPhotoLink
                                 photo={photo}
                                 className="blog22_item-link w-lightbox w-inline-block"

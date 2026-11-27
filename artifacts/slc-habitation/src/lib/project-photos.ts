@@ -1,5 +1,5 @@
 /** Owner-supplied project photography, shared by the portfolio and services. */
-function projectPhoto(
+export function projectPhoto(
   id: string,
   width: number,
   height: number,
@@ -13,7 +13,11 @@ function projectPhoto(
     id,
     src: `${path}-p-800.webp`,
     fullSrc: `${path}.webp`,
-    srcSet: `${path}-p-500.webp 500w, ${path}-p-800.webp 800w, ${path}.webp ${width}w`,
+    srcSet: [
+      ...(width > 500 ? [`${path}-p-500.webp 500w`] : []),
+      ...(width > 800 ? [`${path}-p-800.webp 800w`] : []),
+      `${path}.webp ${width}w`,
+    ].join(', '),
     sizes: '(min-width: 768px) 45vw, 100vw',
     width,
     height,
